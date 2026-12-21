@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "episodic-playbook-extractor"
+version = "0.1.0"
+description = "Distills raw multi-turn agent tool-execution trajectories into structured reusable playbooks with preconditions, winning sequences, pitfalls, and verifiers"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+episodic-playbook-extractor = "episodic_playbook_extractor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["episodic_playbook_extractor*"]
